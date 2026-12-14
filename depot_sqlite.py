@@ -13,7 +13,7 @@ class DepotSQLite:
                 CREATE TABLE IF NOT EXISTS etudiants (
                     id INTEGER PRIMARY KEY AUTOINCREMENT,
                     nom TEXT NOT NULL,
-                    note REAL NOT NULL
+                    note REAL NOT NULL CHECK (note BETWEEN 0 AND 20)
                 )
             """)
 
